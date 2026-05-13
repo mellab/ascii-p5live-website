@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Exposición web de escrituras, narrativas imposibles y cámara ASCII en vivo."
+    >
+    <title>Escrituras y narrativas imposibles con carácteres de texto</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header" id="boot">
+      <div class="boot-grid" aria-hidden="true">
+        <pre>
+ASCII-P5LIVE-WEB
+root:/expo/texto_imposible
+mode: documento_estatico
+cam : /sketches/camera-ascii/
+net : bbs / ftp / consola
+        </pre>
+      </div>
+
+      <div class="boot-panel" aria-labelledby="site-title">
+        <p class="kicker">[boot] /expo/texto_imposible</p>
+        <h1 id="site-title">Escrituras y narrativas imposibles con carácteres de texto</h1>
+        <p class="terminal-line">
+          <span>estado:</span>
+          <strong>en línea</strong>
+          <span aria-hidden="true">::</span>
+          <time id="status-clock" datetime="">sincronizando reloj</time>
+        </p>
+      </div>
+    </header>
+
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a href="#declaracion">00 declaración</a>
+      <a href="#camara">01 cámara ASCII</a>
+      <a href="#indice">02 índice futuro</a>
+      <a href="#notas">03 notas</a>
+      <a href="#creditos">04 créditos</a>
+    </nav>
+
+    <main id="contenido">
+      <section class="section section-curatorial" id="declaracion" aria-labelledby="declaracion-title">
+        <div class="section-label" aria-hidden="true">[00]</div>
+        <div class="section-body">
+          <h2 id="declaracion-title">Declaración curatorial</h2>
+          <p>
+            Esta exposición toma el carácter de texto como una unidad mínima de
+            imagen, memoria y ruido. Letras, signos, números y espacios dejan de
+            obedecer únicamente a la lectura lineal: se agrupan, titilan,
+            erosionan la pantalla y producen escenas que parecen haber sido
+            transmitidas por terminales, foros, cámaras defectuosas y archivos
+            recuperados.
+          </p>
+          <p>
+            Las narrativas imposibles aparecen cuando el texto intenta hacer lo
+            que no le corresponde: convertirse en cuerpo, paisaje, interferencia,
+            máscara o archivo vivo. El sitio funciona como una sala inicial y
+            portátil, lista para sumar obras, páginas de artistas y experimentos
+            de escritura visual sin depender de bases de datos ni herramientas de
+            compilación.
+          </p>
+          <pre class="terminal-transcript" aria-label="Registro de arranque de la exposición">login: visitante
+mount /sala/texto
+ls -la obras/
+000-camara-ascii     activo     iframe/cam
+001-ficha-artista    pendiente  plantilla
+002-fragmentos-red   pendiente  archivo</pre>
+          <div class="signal-strip" aria-hidden="true">
+            -- TXT -- ASCII -- BBS -- FTP -- CRT -- NET.ART -- P5 -- HYDRA -- LIVE CAM --
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-camera" id="camara" aria-labelledby="camara-title">
+        <div class="section-label" aria-hidden="true">[01]</div>
+        <div class="section-body">
+          <h2 id="camara-title">Cámara ASCII en vivo</h2>
+          <p>
+            Este módulo solicita permiso para usar la cámara y convertir la señal
+            en una imagen de texto. La cámara funciona en <code>localhost</code>
+            y en GitHub Pages con HTTPS; no funciona al abrir el archivo como
+            <code>file://</code>.
+          </p>
+
+          <ul class="inline-notes" aria-label="Controles del módulo de cámara">
+            <li><kbd>1</kbd> alterna scanlines</li>
+            <li><kbd>+</kbd> / <kbd>-</kbd> desplaza la banda térmica</li>
+          </ul>
+
+          <figure class="terminal-viewport">
+            <figcaption>
+              <span>cam0.local</span>
+              <span>hydra/p5.asciify</span>
+            </figcaption>
+            <iframe
+              title="Cámara en vivo convertida a ASCII"
+              src="sketches/camera-ascii/"
+              allow="camera; autoplay"
+            ></iframe>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section section-index" id="indice" aria-labelledby="indice-title">
+        <div class="section-label" aria-hidden="true">[02]</div>
+        <div class="section-body">
+          <h2 id="indice-title">Índice futuro de obras y artistas</h2>
+          <p>
+            La exposición empieza como una sola página, pero su estructura queda
+            preparada para abrir carpetas por obra, artista, proceso o archivo.
+          </p>
+
+          <ol class="work-index">
+            <li>
+              <article>
+                <p class="item-code">/obras/000-camara-ascii/</p>
+                <h3>Terminal térmica para una cámara doméstica</h3>
+                <p>
+                  Boceto en vivo con p5, Hydra y render ASCII. Estado:
+                  prototipo integrado.
+                </p>
+              </article>
+            </li>
+            <li>
+              <article>
+                <p class="item-code">/artistas/nombre-apellido/</p>
+                <h3>Ficha de artista</h3>
+                <p>
+                  Plantilla futura para biografía breve, obra, texto de sala,
+                  enlaces y documentación.
+                </p>
+              </article>
+            </li>
+            <li>
+              <article>
+                <p class="item-code">/archivo/fragmentos/</p>
+                <h3>Fragmentos de red</h3>
+                <p>
+                  Espacio reservado para capturas, poemas de consola, logs,
+                  diagramas y páginas estáticas anexas.
+                </p>
+              </article>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section-notes" id="notas" aria-labelledby="notas-title">
+        <div class="section-label" aria-hidden="true">[03]</div>
+        <div class="section-body">
+          <h2 id="notas-title">Instrucciones y notas</h2>
+          <div class="note-grid">
+            <article>
+              <h3>Ejecutar localmente</h3>
+              <p>Desde la carpeta del proyecto:</p>
+              <div class="command-row">
+                <code id="server-command">python3 -m http.server 8000</code>
+                <button type="button" data-copy="#server-command" aria-label="Copiar comando del servidor">
+                  copiar
+                </button>
+              </div>
+              <p>Después abrir <a href="http://localhost:8000">http://localhost:8000</a>.</p>
+            </article>
+
+            <article>
+              <h3>Editar la exposición</h3>
+              <p>
+                El texto principal vive en <code>index.html</code>, la atmósfera
+                visual en <code>styles/main.css</code> y la cámara en
+                <code>sketches/camera-ascii/sketch.js</code>.
+              </p>
+            </article>
+
+            <article>
+              <h3>Compatibilidad</h3>
+              <p>
+                La página es estática y portátil. Las dependencias del boceto se
+                cargan desde CDN dentro del iframe para mantener separada la sala
+                principal.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="creditos">
+      <div>
+        <h2>Créditos</h2>
+        <p>
+          Sitio estático para una exposición de escritura visual, ASCII y cámara
+          en vivo. Código preparado para GitHub Pages y contribuciones por pull
+          request.
+        </p>
+      </div>
+      <p class="footer-signal" aria-hidden="true">EOF / NO CARRIER / volver al inicio</p>
+    </footer>
+  </body>
+</html>
